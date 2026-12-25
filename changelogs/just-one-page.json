@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "versionCode": 37,
+  "versionName": "1.33",
+  "changes": [
+    "Cartelle virtuali e più tag per libro, con filtri combinabili per stato di lettura (organizzazione locale).",
+    "Offerte ebook: accesso alle pagine ufficiali e verifica di compatibilità EPUB.",
+    "Traduci parole e brevi frasi inglesi in italiano durante la lettura EPUB; modello offline scaricabile via Wi-Fi.",
+    "Changelog nel popup degli aggiornamenti."
+  ]
+}
