@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "versionCode": 14,
+  "versionName": "1.7.1",
+  "changes": [
+    "Il popup di aggiornamento mostra le novità della versione disponibile."
+  ]
+}
