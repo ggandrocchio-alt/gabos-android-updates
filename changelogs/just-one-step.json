@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "versionCode": 86,
+  "versionName": "0.85-firebase",
+  "changes": [
+    "Nell’Inbox puoi creare una nuova nota o aggiungere una cattura a una nota esistente, conservando il contenuto.",
+    "Cattura idea con titolo e descrizione facoltativa; il pulsante Salva è in basso.",
+    "Dopo l’eliminazione il focus resta sulla voce vicina.",
+    "Riordino di progetti e azioni con anteprima durante il trascinamento.",
+    "Il popup di aggiornamento mostra le novità della versione."
+  ]
+}
