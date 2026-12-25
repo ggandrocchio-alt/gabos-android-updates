@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "versionCode": 23,
+  "versionName": "1.22",
+  "changes": [
+    "Gestisci più fonti musicali: aggiungi, disattiva o rimuovi una cartella senza perdere l’accesso ai brani già importati.",
+    "Importazioni senza doppioni dalle cartelle sovrapposte, mantenendo identificativi e ascolti dei brani.",
+    "Scopri album: consigli dalla CD-teca, ricerca MusicBrainz per artista o genere e lista Da ascoltare.",
+    "Acquista album: ricerca di CD, vinili e musicassette sui principali negozi; collegamento alle recensioni di Album of the Year.",
+    "Il popup degli aggiornamenti mostra le novità della versione."
+  ]
+}
