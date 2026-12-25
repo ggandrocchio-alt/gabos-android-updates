@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 39,
-  "versionName": "1.35",
+  "versionCode": 40,
+  "versionName": "1.36",
   "changes": [
-    "Importa tutti i nuovi EPUB e PDF dalla cartella Google Drive selezionata, anche dalle sottocartelle se attivate.",
-    "Anteprima dei file, avanzamento e annullamento: i libri identici vengono saltati senza aprirli né duplicarli.",
-    "Nessuna copia aggiuntiva su Drive: i libri importati restano nella libreria dell’app e si può riprovare dopo un errore."
+    "Importazione da Drive anche a schermo spento o mentre usi altre app, con notifica di avanzamento e annullamento.",
+    "Ripresa sicura delle importazioni interrotte dopo il controllo dell’account; i libri già presenti non vengono duplicati.",
+    "Dettagli degli errori per singolo file, tentativi limitati per problemi temporanei e controllo dell’integrità dei download."
   ]
 }
