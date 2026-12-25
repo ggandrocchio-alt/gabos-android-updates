@@ -1,11 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 37,
-  "versionName": "1.33",
+  "versionCode": 38,
+  "versionName": "1.34",
   "changes": [
-    "Cartelle virtuali e più tag per libro, con filtri combinabili per stato di lettura (organizzazione locale).",
-    "Offerte ebook: accesso alle pagine ufficiali e verifica di compatibilità EPUB.",
-    "Traduci parole e brevi frasi inglesi in italiano durante la lettura EPUB; modello offline scaricabile via Wi-Fi.",
-    "Changelog nel popup degli aggiornamenti."
+    "Apertura EPUB senza mostrare prima l’inizio del capitolo: la pagina salvata appare dopo il ripristino della posizione e dell’impaginazione.",
+    "Apertura PDF con schermata neutra del tema fino alla pagina pronta; gestione degli errori senza blocchi."
   ]
 }
