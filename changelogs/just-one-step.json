@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 87,
-  "versionName": "0.86-firebase",
+  "versionCode": 88,
+  "versionName": "0.87-firebase",
   "changes": [
-    "Ripristinato il riordino precedente di progetti e azioni, trascinando la maniglia e mostrando la linea di inserimento.",
-    "Mantenute le novità di Inbox e tutte le altre funzionalità."
+    "Il pulsante Cal del widget apre la selezione dei calendari Google, salvata separatamente per ogni widget.",
+    "Le festività identiche e gli appuntamenti duplicati vengono raggruppati senza modificare gli eventi originali."
   ]
 }
