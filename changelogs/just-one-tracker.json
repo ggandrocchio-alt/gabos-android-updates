@@ -1,8 +1,11 @@
 {
   "schema": 1,
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.2.0",
   "changes": [
-    "Il popup di aggiornamento mostra le novità della versione disponibile."
+    "Just One Dashboard: nuova veste grafica e riepilogo di oggi.",
+    "Integrazioni locali con Just One Page, Just One Round e Bible Chapter Tracker, previa attivazione nelle app.",
+    "Abitudini e log con checkbox, contatori, timer e note per data; i log e le note sono locali.",
+    "Widget ridimensionabile 2×2, riepilogo e comandi di oggi per singola voce; modifica manuale della durata dalla griglia."
   ]
 }
