@@ -1,8 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 98,
-  "versionName": "1.97",
+  "versionCode": 99,
+  "versionName": "1.98",
   "changes": [
-    "Il popup di aggiornamento mostra le novità della versione disponibile."
+    "Corretto il passaggio manuale tra il video YouTube e la modalità audio già presente: mantiene posizione, velocità e ripetizione.",
+    "Il player salva la posizione prima della pausa e non apre una nuova schermata quando si mette l’app in background.",
+    "Corretto l’helper del player audio senza rimuovere le funzionalità esistenti."
   ]
 }
