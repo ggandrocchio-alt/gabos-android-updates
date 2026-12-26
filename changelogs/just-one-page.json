@@ -1,10 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 40,
-  "versionName": "1.36",
+  "versionCode": 41,
+  "versionName": "1.37",
   "changes": [
-    "Importazione da Drive anche a schermo spento o mentre usi altre app, con notifica di avanzamento e annullamento.",
-    "Ripresa sicura delle importazioni interrotte dopo il controllo dell’account; i libri già presenti non vengono duplicati.",
-    "Dettagli degli errori per singolo file, tentativi limitati per problemi temporanei e controllo dell’integrità dei download."
+    "I comandi Filtri, Gestisci e Offerte ebook sono ora icone compatte nella libreria.",
+    "Puoi rimuovere un libro dalla raccolta e ripristinarlo da Gestisci → Libri rimossi, senza perdere file, progressi e sottolineature."
   ]
 }
