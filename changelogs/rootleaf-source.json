@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 101,
-  "versionName": "2.00",
+  "versionCode": 102,
+  "versionName": "2.01",
   "changes": [
-    "Rimosso il player YouTube incorporato nel feed: non compare più alcun iframe nel lettore articoli.",
-    "Per i video YouTube del feed restano Ascolta solo audio (player unico con background), Riproduci video e Apri in YouTube.",
-    "Il player full-screen conserva Ascolta solo audio, Salva offline e ripresa della posizione."
+    "YouTube nel feed: restano Ascolta e Apri in YouTube, senza player video incorporato.",
+    "Il comando Ascolta usa il player condiviso per i contenuti compatibili.",
+    "Preservati i controlli di privacy, la ripresa e la gestione della riproduzione dei podcast."
   ]
 }
