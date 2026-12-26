@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 100,
-  "versionName": "1.99",
+  "versionCode": 101,
+  "versionName": "2.00",
   "changes": [
-    "Aggiunto il pulsante Ascolta solo audio direttamente nel riquadro YouTube dei feed.",
-    "Il passaggio al player audio esistente conserva la posizione e mette in pausa il video. Conservato Apri in YouTube e rispettate le protezioni di contenuto e account."
+    "Rimosso il player YouTube incorporato nel feed: non compare più alcun iframe nel lettore articoli.",
+    "Per i video YouTube del feed restano Ascolta solo audio (player unico con background), Riproduci video e Apri in YouTube.",
+    "Il player full-screen conserva Ascolta solo audio, Salva offline e ripresa della posizione."
   ]
 }
