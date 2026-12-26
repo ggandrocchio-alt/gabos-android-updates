@@ -1,10 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 99,
-  "versionName": "1.98",
+  "versionCode": 100,
+  "versionName": "1.99",
   "changes": [
-    "Corretto il passaggio manuale tra il video YouTube e la modalità audio già presente: mantiene posizione, velocità e ripetizione.",
-    "Il player salva la posizione prima della pausa e non apre una nuova schermata quando si mette l’app in background.",
-    "Corretto l’helper del player audio senza rimuovere le funzionalità esistenti."
+    "Aggiunto il pulsante Ascolta solo audio direttamente nel riquadro YouTube dei feed.",
+    "Il passaggio al player audio esistente conserva la posizione e mette in pausa il video. Conservato Apri in YouTube e rispettate le protezioni di contenuto e account."
   ]
 }
