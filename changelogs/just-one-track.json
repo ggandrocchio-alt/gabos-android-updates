@@ -1,1 +1,1 @@
-{"schema":1,"versionCode":24,"versionName":"1.23","changes":["Corretto l’avanzamento degli album al 99% dopo un ascolto completo: i piccoli scarti di temporizzazione non impediscono di raggiungere il 100%.","Restano esclusi gli intervalli saltati e i brani non completati; lo storico e il conteggio degli ascolti completi sono preservati."]}
+{"schema":1,"versionCode":25,"versionName":"1.24","changes":["Custodia CD: il retro mostra l'intera immagine senza la banda nera della cerniera, con proporzioni originali e bordo trasparente. Il fronte rimane invariato."]}
