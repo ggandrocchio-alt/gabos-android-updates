@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 41,
-  "versionName": "1.37",
+  "versionCode": 42,
+  "versionName": "1.38",
   "changes": [
-    "I comandi Filtri, Gestisci e Offerte ebook sono ora icone compatte nella libreria.",
-    "Puoi rimuovere un libro dalla raccolta e ripristinarlo da Gestisci → Libri rimossi, senza perdere file, progressi e sottolineature."
+    "La libreria e gli elenchi di Drive caricano i libri rimanenti durante lo scorrimento, senza il pulsante Mostra altri.",
+    "Cinque colori per le sottolineature EPUB e le aree PDF; il colore dei segni salvati si modifica dalla lista Sottolineature.",
+    "Collegamento facoltativo a Just One Dashboard: condivide soltanto il numero di pagine registrate oggi, sullo stesso dispositivo."
   ]
 }
