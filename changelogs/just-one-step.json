@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 88,
-  "versionName": "0.87-firebase",
+  "versionCode": 89,
+  "versionName": "0.88-firebase",
   "changes": [
-    "Il pulsante Cal del widget apre la selezione dei calendari Google, salvata separatamente per ogni widget.",
-    "Le festività identiche e gli appuntamenti duplicati vengono raggruppati senza modificare gli eventi originali."
+    "Indicatore dell’ora corrente nella timeline del widget e della Home, visibile nella giornata e fascia oraria correnti.",
+    "Timeline completa di oggi in Home: azioni, routine, eventi, collegamento Ora, selezione calendari e creazione direttamente dagli orari."
   ]
 }
