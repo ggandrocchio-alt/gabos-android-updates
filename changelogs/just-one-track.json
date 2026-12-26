@@ -1,12 +1,1 @@
-{
-  "schema": 1,
-  "versionCode": 23,
-  "versionName": "1.22",
-  "changes": [
-    "Gestisci più fonti musicali: aggiungi, disattiva o rimuovi una cartella senza perdere l’accesso ai brani già importati.",
-    "Importazioni senza doppioni dalle cartelle sovrapposte, mantenendo identificativi e ascolti dei brani.",
-    "Scopri album: consigli dalla CD-teca, ricerca MusicBrainz per artista o genere e lista Da ascoltare.",
-    "Acquista album: ricerca di CD, vinili e musicassette sui principali negozi; collegamento alle recensioni di Album of the Year.",
-    "Il popup degli aggiornamenti mostra le novità della versione."
-  ]
-}
+{"schema":1,"versionCode":24,"versionName":"1.23","changes":["Corretto l’avanzamento degli album al 99% dopo un ascolto completo: i piccoli scarti di temporizzazione non impediscono di raggiungere il 100%.","Restano esclusi gli intervalli saltati e i brani non completati; lo storico e il conteggio degli ascolti completi sono preservati."]}
