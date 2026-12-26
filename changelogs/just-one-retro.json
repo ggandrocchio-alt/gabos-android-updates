@@ -1,1 +1,9 @@
-{"schema":1,"versionCode":17,"versionName":"0.5.3","changes":["Animazione iniziale più lenta, con lo scorrimento del logo a tre secondi.","Nuove console: CPS1/2/3, Neo Geo, Nintendo 64, Dreamcast, Nintendo 3DS e PS2; scelta emulatori per console e gioco.","Layout Galileo orizzontale a schermo intero con elenco e dettagli; Taco verticale invariato.","Più controller Bluetooth selezionabili: profilo individuale e riapertura opzionale dell’ultimo gioco."]}
+{
+  "schema": 1,
+  "versionCode": 18,
+  "versionName": "0.5.4",
+  "changes": [
+    "Tema grafico associabile a ogni controller Bluetooth, indipendentemente dal layout.",
+    "All’apertura con un controller viene applicato automaticamente il tema scelto; i profili precedenti conservano il comportamento preesistente."
+  ]
+}
