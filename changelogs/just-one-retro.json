@@ -1,9 +1,1 @@
-{
-  "schema": 1,
-  "versionCode": 18,
-  "versionName": "0.5.4",
-  "changes": [
-    "Tema grafico associabile a ogni controller Bluetooth, indipendentemente dal layout.",
-    "All’apertura con un controller viene applicato automaticamente il tema scelto; i profili precedenti conservano il comportamento preesistente."
-  ]
-}
+{"schema":1,"versionCode":19,"versionName":"0.5.5","changes":["Due temi globali, DMG e ModRetro, disponibili in verticale e in orizzontale.","Filtro Dot Matrix anche durante le animazioni di avvio: scorrimento classico DMG e animazione Color originale ClipBoy per ModRetro.","Profili Bluetooth semplificati: scelta del layout e avvio opzionale dell’ultimo gioco oppure di una ROM selezionata dalla libreria.","Se il gioco scelto non è più disponibile, ClipBoy si apre senza avviare un gioco diverso."]}
