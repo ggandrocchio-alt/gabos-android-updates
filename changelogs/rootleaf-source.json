@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 104,
-  "versionName": "2.03",
+  "versionCode": 105,
+  "versionName": "2.04",
   "changes": [
-    "Scheda video del feed: miniatura e comandi in un solo player compatto, con Play centrale e icone audio e apertura YouTube.",
-    "Rimossi i pulsanti a tutta larghezza e la miniatura duplicata; accessibilità, controlli podcast e protezioni della libreria mantenuti."
+    "Player integrato unico per feed, podcast, video, bacheche e archivio, con comandi compatti, velocità, avanzamento e solo audio per le sorgenti compatibili.",
+    "Barra di riproduzione persistente con titolo, pausa, stop e riapertura; IPTV, streaming torrent e file offline utilizzano gli stessi controlli.",
+    "Rilevamento dei video compatibili nel browser e download locale per file diretti autorizzati. Rimosse le vecchie interfacce di riproduzione duplicate."
   ]
 }
