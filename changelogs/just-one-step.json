@@ -1,9 +1,1 @@
-{
-  "schema": 1,
-  "versionCode": 89,
-  "versionName": "0.88-firebase",
-  "changes": [
-    "Indicatore dell’ora corrente nella timeline del widget e della Home, visibile nella giornata e fascia oraria correnti.",
-    "Timeline completa di oggi in Home: azioni, routine, eventi, collegamento Ora, selezione calendari e creazione direttamente dagli orari."
-  ]
-}
+{"schema":1,"versionCode":90,"versionName":"0.89-firebase","changes":["Home essenziale con prossime azioni, attività in sospeso e calendario di oggi.","Lista Azioni essenziale e filtri Oggi e Azioni singole; le viste già disponibili restano accessibili.","Timeboxing dal menu di ogni azione aperta: scegli lo slot di oggi e spostala senza duplicati.","Inserimento di azioni ed eventi Tutto il giorno e recupero delle attività non completate dei giorni precedenti."]}
