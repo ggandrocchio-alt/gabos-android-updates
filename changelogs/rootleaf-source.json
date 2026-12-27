@@ -1,10 +1,1 @@
-{
-  "schema": 1,
-  "versionCode": 105,
-  "versionName": "2.04",
-  "changes": [
-    "Player integrato unico per feed, podcast, video, bacheche e archivio, con comandi compatti, velocità, avanzamento e solo audio per le sorgenti compatibili.",
-    "Barra di riproduzione persistente con titolo, pausa, stop e riapertura; IPTV, streaming torrent e file offline utilizzano gli stessi controlli.",
-    "Rilevamento dei video compatibili nel browser e download locale per file diretti autorizzati. Rimosse le vecchie interfacce di riproduzione duplicate."
-  ]
-}
+{"schema":1,"versionCode":106,"versionName":"2.05","changes":["Ripristinati i sorgenti completi del player universale dopo il problema di compilazione.","Mantenuti il player integrato e i controlli di isolamento dei profili cloud."]}
