@@ -1,10 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 103,
-  "versionName": "2.02",
+  "versionCode": 104,
+  "versionName": "2.03",
   "changes": [
-    "Screenshot disponibili nei feed e negli articoli normali della libreria Google; le schermate protette mantengono il blocco.",
-    "YouTube: Ascolta nel profilo Google apre YouTube senza il falso avviso di contenuto protetto.",
-    "Distinti gli errori di verifica della libreria dalle bacheche nascoste; player locale e podcast invariati."
+    "Scheda video del feed: miniatura e comandi in un solo player compatto, con Play centrale e icone audio e apertura YouTube.",
+    "Rimossi i pulsanti a tutta larghezza e la miniatura duplicata; accessibilità, controlli podcast e protezioni della libreria mantenuti."
   ]
 }
