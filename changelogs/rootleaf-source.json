@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 102,
-  "versionName": "2.01",
+  "versionCode": 103,
+  "versionName": "2.02",
   "changes": [
-    "YouTube nel feed: restano Ascolta e Apri in YouTube, senza player video incorporato.",
-    "Il comando Ascolta usa il player condiviso per i contenuti compatibili.",
-    "Preservati i controlli di privacy, la ripresa e la gestione della riproduzione dei podcast."
+    "Screenshot disponibili nei feed e negli articoli normali della libreria Google; le schermate protette mantengono il blocco.",
+    "YouTube: Ascolta nel profilo Google apre YouTube senza il falso avviso di contenuto protetto.",
+    "Distinti gli errori di verifica della libreria dalle bacheche nascoste; player locale e podcast invariati."
   ]
 }
