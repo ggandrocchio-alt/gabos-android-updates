@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 7,
-  "versionName": "0.7",
+  "versionCode": 8,
+  "versionName": "0.8",
   "changes": [
-    "Creazione di schemi Mermaid autonomi e inserimento di più diagrammi nei documenti Markdown.",
-    "Editor grafico offline con forme, etichette, connettori, trascinamento, zoom e annulla/ripeti.",
-    "Modifica dei diagrammi esistenti nello stesso blocco, con vista sorgente per la sintassi Mermaid avanzata."
+    "Nuovo stile Foglio: indice tipografico, pagina con margine numerato, figure e modalità notturna persistente.",
+    "Editor grafico a schermo intero, con uscita rapida e mantenimento dello zoom.",
+    "Frecce direzionali sulle forme selezionate: creano un elemento già collegato senza sovrapposizioni, annullabile in un solo passo."
   ]
 }
