@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 92,
-  "versionName": "0.91-firebase",
+  "versionCode": 93,
+  "versionName": "0.92-firebase",
   "changes": [
-    "Gli eventi dell’agenda si aprono nella fonte corretta: Just One Step o Google Calendar.",
-    "Data e ora dell’azione in un’unica sezione, con agenda sempre attiva per le azioni pianificate e promemoria facoltativo.",
-    "Widget più essenziale: rimosse le scorciatoie Azione e Cal; selezione dei calendari dal menu dell’app.",
-    "Nelle routine, il menu di ogni azione permette di aggiungerne o eliminarne una senza alterare lo storico.",
-    "I campi di scrittura avviano la tastiera con la maiuscola automatica."
+    "Routine: aggiunta e rimozione diretta delle azioni, programmazione dall’agenda e apertura della ricorrenza con progresso delle azioni completate.",
+    "Azioni ricorrenti giornaliere, settimanali, mensili e annuali: la prossima ricorrenza resta da fare e lo storico viene conservato.",
+    "Nuove viste Settimana e Timeboxing nel calendario.",
+    "Widget: toccando il giorno si apre Timeboxing; al posto di Apri, contatori interattivi delle attività in sospeso e in attesa.",
+    "Nel calendario vengono mostrati soltanto i calendari Google visibili e sincronizzati sul dispositivo."
   ]
 }
