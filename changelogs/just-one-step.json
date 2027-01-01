@@ -1,1 +1,12 @@
-{"schema":1,"versionCode":91,"versionName":"0.90-firebase","changes":["Nel widget del giorno le attività in sospeso compaiono prima della timeline e si aprono con un tocco.","Toccando un’azione nella timeline del widget si apre il dettaglio modificabile; la casella resta separata.","Creando un evento da uno slot del calendario si può scegliere Google Calendar o Just One Step, con data e orario già impostati."]}
+{
+  "schema": 1,
+  "versionCode": 92,
+  "versionName": "0.91-firebase",
+  "changes": [
+    "Gli eventi dell’agenda si aprono nella fonte corretta: Just One Step o Google Calendar.",
+    "Data e ora dell’azione in un’unica sezione, con agenda sempre attiva per le azioni pianificate e promemoria facoltativo.",
+    "Widget più essenziale: rimosse le scorciatoie Azione e Cal; selezione dei calendari dal menu dell’app.",
+    "Nelle routine, il menu di ogni azione permette di aggiungerne o eliminarne una senza alterare lo storico.",
+    "I campi di scrittura avviano la tastiera con la maiuscola automatica."
+  ]
+}
