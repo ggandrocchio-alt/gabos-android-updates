@@ -1,12 +1,11 @@
 {
   "schema": 1,
-  "versionCode": 93,
-  "versionName": "0.92-firebase",
+  "versionCode": 94,
+  "versionName": "0.93-firebase",
   "changes": [
-    "Routine: aggiunta e rimozione diretta delle azioni, programmazione dall’agenda e apertura della ricorrenza con progresso delle azioni completate.",
-    "Azioni ricorrenti giornaliere, settimanali, mensili e annuali: la prossima ricorrenza resta da fare e lo storico viene conservato.",
-    "Nuove viste Settimana e Timeboxing nel calendario.",
-    "Widget: toccando il giorno si apre Timeboxing; al posto di Apri, contatori interattivi delle attività in sospeso e in attesa.",
-    "Nel calendario vengono mostrati soltanto i calendari Google visibili e sincronizzati sul dispositivo."
+    "La sezione Routine diventa Checklist: modelli manuali o con promemoria singolo, routine solo se periodiche.",
+    "Aggiungi le azioni a una checklist dal menu dell’azione; riutilizza le checklist nei progetti con esecuzioni indipendenti.",
+    "Riordina le azioni delle checklist trascinando le maniglie, modifica il testo con un tocco e rimuovi le voci dal menu; le esecuzioni già avviate restano intatte.",
+    "Le checklist pianificate si aprono dal calendario con il numero di azioni completate; lo storico già salvato viene conservato."
   ]
 }
