@@ -1,8 +1,11 @@
 {
   "schema": 1,
-  "versionCode": 14,
-  "versionName": "1.7.1",
+  "versionCode": 15,
+  "versionName": "1.7.2",
   "changes": [
-    "Il popup di aggiornamento mostra le novità della versione disponibile."
+    "Nei Report puoi filtrare le spese per persona o visualizzare le spese senza persona.",
+    "Totali mensili, categorie e andamento annuale si aggiornano con il filtro; la vista complessiva mantiene saldo e previsioni.",
+    "Nuovo stile Registro essenziale: schermate più pulite, liste continue, separatori leggeri e navigazione compatta.",
+    "Filtri per tipo e persona facilmente accessibili; grafico delle uscite annuali per persona con dettaglio mensile."
   ]
 }
