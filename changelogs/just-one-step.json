@@ -1,11 +1,1 @@
-{
-  "schema": 1,
-  "versionCode": 94,
-  "versionName": "0.93-firebase",
-  "changes": [
-    "La sezione Routine diventa Checklist: modelli manuali o con promemoria singolo, routine solo se periodiche.",
-    "Aggiungi le azioni a una checklist dal menu dell’azione; riutilizza le checklist nei progetti con esecuzioni indipendenti.",
-    "Riordina le azioni delle checklist trascinando le maniglie, modifica il testo con un tocco e rimuovi le voci dal menu; le esecuzioni già avviate restano intatte.",
-    "Le checklist pianificate si aprono dal calendario con il numero di azioni completate; lo storico già salvato viene conservato."
-  ]
-}
+{"schema":1,"versionCode":95,"versionName":"0.94-firebase","changes":["Nuova griglia oraria del widget Timeboxing in stile Blu Classico: orari e pulsanti di aggiunta su colonne separate, appuntamenti mostrati una sola volta.","L’ora corrente è evidenziata con un fondo arancione tenue e una linea che indica i minuti trascorsi; viene mostrato il tempo libero disponibile.","La griglia si apre sulle prossime ore; restano disponibili navigazione, zoom, filtri, attività in sospeso e in attesa, completamento e modifica delle azioni.","Visualizzazione in sola lettura dei Google Tasks in Azioni e nel Calendario: elenchi, ricerca e scadenze giornaliere.","Collegamento Google facoltativo e separato, senza modifica o duplicazione delle azioni."]}
