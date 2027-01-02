@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 52,
-  "versionName": "0.52",
+  "versionCode": 53,
+  "versionName": "0.53",
   "changes": [
-    "In Impostazioni puoi condividere con Just One Dashboard il totale dei capitoli registrati oggi.",
-    "La condivisione locale è facoltativa, separata per account e non include titoli o testi."
+    "Nella lettura a pagine, il testo si adatta allo spazio realmente disponibile: navigazione e pulsante Segna come letto restano visibili senza scorrimenti inutili.",
+    "Il numero delle pagine si aggiorna automaticamente quando compaiono avvisi, controlli audio o azioni del piano di lettura."
   ]
 }
